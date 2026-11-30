@@ -1,0 +1,25 @@
+
+# Environment secrets
+.env
+.env.*
+
+# Database backups
+database/*.sql
+*.sql
+*.sql.gz
+
+# Uploaded documents
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
